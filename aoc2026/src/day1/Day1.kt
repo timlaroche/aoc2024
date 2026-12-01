@@ -5,14 +5,26 @@ import Day
 class Day1(isTest: Boolean) : Day(isTest) {
 
     fun part1(): Int {
-        val lines = Helper2026.readAsLines(inputFile).map { it.toInt() };
-        val sortedFreq = lines.groupingBy { it }.eachCount().entries.sortedByDescending { it.value };
-        return sortedFreq.take(3).map{it.key}.reduce { acc, x -> acc * x  }
+        return Helper2026.readAsLines(inputFile)
+            .map { it.toInt() }
+            .groupingBy { it }
+            .eachCount()
+            .entries
+            .sortedByDescending { it.value }
+            .take(3)
+            .map{it.key}
+            .fold(1) { acc, x -> acc * x  }
     }
 
     fun part2(): Int {
-        val lines = Helper2026.readAsLines(inputFile).map { it.toInt() };
-        val sortedFreq = lines.groupingBy { it }.eachCount().entries.sortedBy { it.value };
-        return sortedFreq.take(3).map{it.key}.reduce { acc, x -> acc * x  }
+        return Helper2026.readAsLines(inputFile)
+            .map { it.toInt() }
+            .groupingBy { it }
+            .eachCount()
+            .entries
+            .sortedBy { it.value }
+            .take(3)
+            .map{it.key}
+            .fold(1) { acc, x -> acc * x  }
     }
 }
