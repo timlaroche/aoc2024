@@ -1,8 +1,8 @@
-import day1.Day1
+import day3.Day3
 
 fun main() {
-    val day = Day1(false)
-    val day_test = Day1(true)
+    val day = Day3(false)
+    val day_test = Day3(true)
     println("======test_input======")
     println(day_test.part1())
     println(day_test.part2())
