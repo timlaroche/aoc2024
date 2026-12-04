@@ -105,7 +105,7 @@ class Day3(isTest: Boolean) : Day(isTest) {
                     } catch (_: Exception) { }
 
                     if (contains) {
-                        // make sure it's square
+                        // make sure it's square...
                         val t1 = lengthsquared(p1, p2)
                         val t2 = lengthsquared(p1, targetP3)
                         val t3 = lengthsquared(targetP4, targetP3)
